@@ -1,7 +1,7 @@
 package com.example.projekakhir.utils
 
 object Constants {
-    const val API = "https://10.0.2.2:8000/api/"
+    const val API = "http://10.0.2.2:8000/api/"
 
     //DataStore
 
@@ -14,7 +14,7 @@ object Constants {
     const val USER_ROLE = "user_role"
     const val USER_NAME = "user_name"
 
-    const val IMAGE_URL = "https://10.0.2.2:8000/uploads/"
+    const val IMAGE_URL = "http://10.0.2.2:8000/uploads/"
 
 
 }
